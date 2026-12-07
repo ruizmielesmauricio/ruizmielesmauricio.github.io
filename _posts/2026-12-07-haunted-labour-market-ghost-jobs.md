@@ -2,12 +2,11 @@
 layout: post
 title: "The Haunted Labour Market: How Ghost Jobs Scar Jobseekers and Distort Economic Indicators"
 date: 2026-12-07
+permalink: /ghost-jobs-ireland/
 categories: [Data Analytics, Labour Market]
 tags: [Ghost Jobs, Ireland, Python, NLP, Job Market, Research]
 description: "An investigation into ghost jobs, jobseeker experiences, recruitment data and economic indicators, including an analysis of 18,627 Irish-labelled vacancy records."
 ---
-
-# **The Haunted Labour Market: How Ghost Jobs Scar Jobseekers and Distort Economic Indicators**
 
 There are many things that can trigger our anxiety as professionals but there are two that are very stressful: job hunting and ghosting. 
 
