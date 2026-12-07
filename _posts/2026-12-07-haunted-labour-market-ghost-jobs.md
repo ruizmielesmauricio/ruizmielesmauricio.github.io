@@ -84,7 +84,7 @@ These claims are not just presented by these research but also some other author
 
 Ghost jobs affect not only the jobseekers but also how  macroeconomic metrics like unemployment rates are perceived. There is an intimate connection between job posting and employment rate and is known as the Beveridge Curve. This framework compares how the increase in the job post rate has an inverse relationship with unemployment [[11]](https://www.econstor.eu/bitstream/10419/33802/1/538720255.pdf). Here is an example of how the curve represents the relationship:
 
-[Original Beveridge Curve figure (see Federal Reserve Bank of Richmond reference)](https://www.richmondfed.org/publications/research/economic_brief/2021/eb_21-36)
+![Beveridge Curve illustration of the relationship between vacancies and unemployment]({{ '/assets/img/ghost-jobs/beveridge.png' | relative_url }})
 
 *SOURCE: Federal Reserve Bank of Richmond *[*[12]*](https://www.richmondfed.org/publications/research/economic_brief/2021/eb_21-36)
 
@@ -113,7 +113,7 @@ To investigate this, I downloaded data from [Headcount Labs](https://headcountla
 
 I started by creating a series of flags to identify potentially suspicious advertisements. These included jobs with descriptions identical or very similar to others, advertisements with different reference numbers but similar responsibilities, publication dates over a year old, inconsistent dates and language suggesting ongoing recruitment or the collection of CVs for future opportunities. Using Python, I identified **2,956 records with identical-description matches, 1,337 with publication metadata at least one year old and 1,869 with inconsistencies between publication and observation dates**. These flags can overlap, and none of them proves that a vacancy is fake. However, they gave me a starting point to investigate which advertisements deserved a closer look.
 
-![Frequency of observable recruitment warning signs](https://raw.githubusercontent.com/ruizmielesmauricio/Ghost-Jobs/main/figures/01_candidate_indicators.png)
+![Frequency of observable recruitment warning signs]({{ '/assets/img/ghost-jobs/01_candidate_indicators.png' | relative_url }})
 
 *Figure 1. The most common warning signs identified across the 18,627 job records.*
 
@@ -121,7 +121,7 @@ I started by creating a series of flags to identify potentially suspicious adver
 
 I wanted to go beyond matching identical words. Two advertisements can describe exactly the same responsibilities while using different language. For that reason, I used **Qwen3-Embedding**, an AI model that compares the meaning of written text, to identify **13,330 highly similar pairs of job descriptions**. I then compared information such as locations, publication dates and job reference numbers to understand why these descriptions matched. The results were interesting: **5,345 pairs appeared to relate to different hiring locations, 335 were possible duplicate advertisements across recruitment sources and 576 showed patterns consistent with possible re-advertising**. Another 7,074 remained unresolved.
 
-![Similar job description pair classifications](https://raw.githubusercontent.com/ruizmielesmauricio/Ghost-Jobs/main/figures/02_semantic_pair_classes.png)
+![Similar job description pair classifications]({{ '/assets/img/ghost-jobs/02_semantic_pair_classes.png' | relative_url }})
 
 *Figure 2. Classification of similar job-description pairs based on their recruitment information.*
 
@@ -131,7 +131,7 @@ But how accurate were these comparisons? To investigate further, I selected **12
 
 I also prepared a sample of advertisements for manual verification, selecting cases with different warning signs. Of these, **20 advertisements were checked** to see whether their application pages were still accessible. The results were mixed: **12 had accessible application routes, four were explicitly closed and four could not be verified because the pages were unavailable or failed to load**. This is another important distinction. A job that has closed might have been filled, while a page that doesn't open could simply have a technical problem. Neither outcome proves that the employer never intended to hire.
 
-![Manual verification outcomes for twenty reviewed advertisements](https://raw.githubusercontent.com/ruizmielesmauricio/Ghost-Jobs/main/figures/03_manual_verification.png)
+![Manual verification outcomes for twenty reviewed advertisements]({{ '/assets/img/ghost-jobs/03_manual_verification.png' | relative_url }})
 
 *Figure 3. Results from the 20 manually reviewed advertisements. This was a targeted sample, not a representative sample of all Irish vacancies.*
 
@@ -141,7 +141,7 @@ Finally, I developed a scoring system to identify advertisements with several wa
 
 However, I wanted to test how reliable that figure was. I reduced and increased the points assigned to repeated-advertising patterns by **25%**, leaving the other indicators and the investigation threshold unchanged. The results changed considerably: with lower weighting, only **177 records (0.95%)** crossed the threshold, while higher weighting increased the number to **1,508 (8.10%)**. Essentially, changing how important we considered one warning sign made a substantial difference to how many jobs the model flagged.
 
-![Weight sensitivity of the exploratory screening model](https://raw.githubusercontent.com/ruizmielesmauricio/Ghost-Jobs/main/figures/04_weight_sensitivity.png)
+![Weight sensitivity of the exploratory screening model]({{ '/assets/img/ghost-jobs/04_weight_sensitivity.png' | relative_url }})
 
 *Figure 4. How changing the importance of advertising-pattern flags by 25% affected the number of job records requiring further investigation.*
 
