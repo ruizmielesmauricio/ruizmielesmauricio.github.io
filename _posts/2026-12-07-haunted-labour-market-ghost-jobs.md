@@ -13,7 +13,7 @@ There are many things that can trigger our anxiety as professionals but there ar
 Before we go forward, there are two key factors to consider here: Whether we are getting ghosted deliberately by recruiters or we are getting fooled by jobs that are never meant to be filled. This last escenario is known as ghost jobs and that will be the epicentre of this investigation. 
 
 [Original diagram: genuine and ghost job advertisements versus jobseeker ghosting](https://app.notion.com/p/Ghost-Jobs-in-Ireland-4156d063645a8084bef2f240241a0ea4)
-
+![Ghost Jobs Diagram]({{ '/assets/img/ghost-jobs/jobs_ghosting_diagram.png' | relative_url }})
 One more thing to consider  is that not all the ghost jobs will ghost you and that some of the actual jobs will do. 
 
 As a professional looking for a new role I have noticed that a vast majority of the applications I have sent have not produced a single answer after weeks. I could not certainly say whether the roles I have applied are genuine or not so I decided to dive into this subject and analyze it from different perspectives: 
